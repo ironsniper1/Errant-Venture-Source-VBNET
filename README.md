@@ -2,12 +2,22 @@
 
 The multiplayer lobby for X-Wing vs. TIE Fighter, Balance of Power and X-Wing Alliance, moved from Visual Basic 6 to VB.NET on .NET 10. It runs on 64-bit Windows 10 and 11. Version 11 clients and servers cannot talk to version 10.
 
+## Download
+
+- **Players:** [ErrantVenture.exe](https://github.com/ironsniper1/Errant-Venture-Source-VBNET/raw/master/Downloads/ErrantVenture.exe)
+- **Server owners:** [ErrantVentureServer.exe](https://github.com/ironsniper1/Errant-Venture-Source-VBNET/raw/master/Downloads/ErrantVentureServer.exe)
+
+Each is a single file that runs as it is, with nothing else to install. You still need your own copy of the games. The programs are not code-signed, so Windows may show "Windows protected your PC" the first time. Checksums are in `Downloads\SHA256SUMS.txt`.
+
+## What's here
+
 | Folder | What it is | Replaces |
 |---|---|---|
 | `Client` | The player's program | `sample.vbp` |
 | `Server` | The lobby server | `sampleecho.vbp` |
 | `Core` | Network protocol, encryption, accounts, game rooms | socket code in the forms |
 | `Tests` | Automated tests | |
+| `Downloads` | The programs, ready to run | |
 
 ## Build and run
 
@@ -22,8 +32,8 @@ dotnet run --project Tests
 To make copies for people who do not have .NET installed (larger files, nothing else to install):
 
 ```powershell
-dotnet publish Client -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o publish\client
-dotnet publish Server -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o publish\server
+dotnet publish Client -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o publish\client
+dotnet publish Server -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o publish\server
 ```
 
 ## Setting up a server
