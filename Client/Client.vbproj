@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ErrantVenture.Client</RootNamespace>
+    <AssemblyName>ErrantVenture</AssemblyName>
+    <StartupObject>ErrantVenture.Client.Program</StartupObject>
+    <ApplicationIcon>Assets\ErrantVenture.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="ErrantVenture.Core" />
+    <ProjectReference Include="..\Core\Core.vbproj" />
+    <EmbeddedResource Include="Assets\*.jpg;Assets\*.wav;Assets\*.txt" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

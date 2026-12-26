@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>ErrantVenture.Core</RootNamespace>
+    <AssemblyName>ErrantVenture.Core</AssemblyName>
+  </PropertyGroup>
+</Project>

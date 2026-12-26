@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ErrantVenture.Server</RootNamespace>
+    <AssemblyName>ErrantVentureServer</AssemblyName>
+    <StartupObject>ErrantVenture.Server.Program</StartupObject>
+    <ApplicationIcon>..\Client\Assets\ErrantVenture.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="ErrantVenture.Core" />
+    <ProjectReference Include="..\Core\Core.vbproj" />
+  </ItemGroup>
+</Project>

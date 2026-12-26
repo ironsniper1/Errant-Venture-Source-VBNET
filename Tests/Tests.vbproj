@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ErrantVenture.Tests</RootNamespace>
+    <AssemblyName>ErrantVenture.Tests</AssemblyName>
+    <StartupObject>ErrantVenture.Tests.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Import Include="ErrantVenture.Core" />
+    <ProjectReference Include="..\Core\Core.vbproj" />
+    <ProjectReference Include="..\Client\Client.vbproj" />
+  </ItemGroup>
+</Project>
