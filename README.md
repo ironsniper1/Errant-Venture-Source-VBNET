@@ -4,8 +4,8 @@ The multiplayer lobby for X-Wing vs. TIE Fighter, Balance of Power and X-Wing Al
 
 ## Download
 
-- **Players:** [ErrantVenture.exe](https://github.com/ironsniper1/Errant-Venture-Source-VBNET/raw/master/Downloads/ErrantVenture.exe)
-- **Server owners:** [ErrantVentureServer.exe](https://github.com/ironsniper1/Errant-Venture-Source-VBNET/raw/master/Downloads/ErrantVentureServer.exe)
+- **Players:** [ErrantVenture.exe](https://github.com/ironsniper1/Errant-Venture-Source-VBNET/releases/latest/download/ErrantVenture.exe)
+- **Server owners:** [ErrantVentureServer.exe](https://github.com/ironsniper1/Errant-Venture-Source-VBNET/releases/latest/download/ErrantVentureServer.exe)
 
 Each is a single file that runs as it is, with nothing else to install. You still need your own copy of the games. The programs are not code-signed, so Windows may show "Windows protected your PC" the first time. Checksums are in `Downloads\SHA256SUMS.txt`.
 
